@@ -1,0 +1,143 @@
+/* Dispositivos médios (tablets e telas até 1024px) */
+@media (max-width: 1024px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 18px;
+        margin-right: 0;
+        margin: 0 10px;
+    }
+
+    .suite1 .suite-card1,
+    .suite2 .suite-card2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .suite1 .suite-img1,
+    .suite2 .suite-img2 {
+        width: 90%;
+        height: auto;
+    }
+
+    .suite1 .suite-texto1,
+    .suite2 .suite-texto2 {
+        max-width: 95%;
+    }
+
+    .beneficios-container {
+        gap: 40px;
+    }
+}
+
+/* Telas pequenas (celulares até 768px) */
+@media (max-width: 768px) {
+
+    header h1 img {
+        width: 180px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    header nav a {
+        font-size: 17px;
+    }
+
+    .beneficios h2 {
+        font-size: 22px;
+    }
+
+    .item img,
+    .item1 img {
+        width: 80px;
+    }
+
+    .suite1,
+    .suite2 {
+        padding: 25px 15px;
+    }
+
+    .suite1 .suite-card1,
+    .suite2 .suite-card2 {
+        gap: 20px;
+    }
+
+    .suite1 .suite-texto1 h3,
+    .suite2 .suite-texto2 h3 {
+        font-size: 20px;
+    }
+
+    .suite1 .suite-texto1 p,
+    .suite2 .suite-texto2 p {
+        font-size: 14px;
+    }
+
+    .botao1,
+    .botao2 {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    .cta-section article h1 {
+        font-size: 24px;
+    }
+
+    .contact img {
+        width: 45px;
+    }
+
+    .contact span {
+        font-size: 24px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
+
+/* Celulares pequenos (até 480px) */
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 img {
+        width: 150px;
+    }
+
+    header nav a {
+        font-size: 16px;
+    }
+
+    .beneficios-container {
+        flex-direction: column;
+    }
+
+    .suite1 .suite-img1,
+    .suite2 .suite-img2 {
+        width: 100%;
+    }
+
+    .suite1 .suite-texto1 p,
+    .suite2 .suite-texto2 p {
+        font-size: 13px;
+    }
+
+    .contact span {
+        font-size: 20px;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
+}
